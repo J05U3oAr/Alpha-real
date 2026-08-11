@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alph₂a — Movilidad Sostenible e Investigación Aplicada</title>
+  <title>Alph₂a — Aplicación del Hidrógeno</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,98 +13,74 @@
 </head>
 <body>
 
-<h1 class="sr-only">Alph₂a — Proyecto universitario de movilidad sostenible e investigación aplicada</h1>
+<h1 class="sr-only">Alph₂a — Proyecto universitario sobre aplicación del hidrógeno en movilidad sostenible</h1>
 
 <div class="boceto-root">
-  <header class="hero reveal is-visible">
-    <div class="hero-lamp" aria-hidden="true">
-      <div class="hero-lamp__beam hero-lamp__beam--copy">
-        <div class="hero-lamp__scale">
-          <div class="hero-lamp__cone hero-lamp__cone--left">
-            <div class="hero-lamp__mask hero-lamp__mask--vertical"></div>
-            <div class="hero-lamp__mask hero-lamp__mask--horizontal"></div>
-          </div>
-          <div class="hero-lamp__cone hero-lamp__cone--right">
-            <div class="hero-lamp__mask hero-lamp__mask--vertical"></div>
-            <div class="hero-lamp__mask hero-lamp__mask--horizontal"></div>
-          </div>
-          <div class="hero-lamp__blur"></div>
-          <div class="hero-lamp__orb"></div>
-          <div class="hero-lamp__core"></div>
-          <div class="hero-lamp__line"></div>
-          <div class="hero-lamp__floor"></div>
-        </div>
-      </div>
-      <div class="hero-lamp__beam hero-lamp__beam--logo">
-        <div class="hero-lamp__scale">
-          <div class="hero-lamp__cone hero-lamp__cone--left">
-            <div class="hero-lamp__mask hero-lamp__mask--vertical"></div>
-            <div class="hero-lamp__mask hero-lamp__mask--horizontal"></div>
-          </div>
-          <div class="hero-lamp__cone hero-lamp__cone--right">
-            <div class="hero-lamp__mask hero-lamp__mask--vertical"></div>
-            <div class="hero-lamp__mask hero-lamp__mask--horizontal"></div>
-          </div>
-          <div class="hero-lamp__blur"></div>
-          <div class="hero-lamp__orb"></div>
-          <div class="hero-lamp__core"></div>
-          <div class="hero-lamp__line"></div>
-          <div class="hero-lamp__floor"></div>
-        </div>
-      </div>
-    </div>
+  <header class="hero hero--home reveal is-visible">
     <nav class="nav-bar" aria-label="Navegación principal">
-      <div class="nav-logo" aria-label="Logo Alph₂a">
+      <a class="nav-logo" href="index.html" aria-label="Inicio Alph₂a">
         <img src="Logo.png" alt="Logo Alph₂a" class="nav-logo__image" />
-      </div>
+      </a>
 
       <ul class="nav-links" role="list">
         <li><a href="#proyecto">Proyecto</a></li>
-        <li><a href="#tecnologia">Enfoque</a></li>
+        <li><a href="#tecnologia">Aplicación</a></li>
         <li><a href="educacion.html">Educación</a></li>
         <li><a href="#equipo">Equipo</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
 
-      <button class="nav-cta" type="button" onclick="window.location.href='educacion.html'">Más info</button>
+      <button class="btn btn-nav" type="button" onclick="window.location.href='educacion.html'">Más info</button>
     </nav>
+
+    <div class="molecule-field" aria-hidden="true">
+      <span class="molecule molecule--one"></span>
+      <span class="molecule molecule--two"></span>
+      <span class="molecule molecule--three"></span>
+    </div>
 
     <div class="hero-content">
       <div class="hero-copy hero-copy--intro">
-        <p class="hero-eyebrow">Innovación · Hidrógeno · Movilidad</p>
+        <p class="hero-eyebrow">Investigación · Hidrógeno · Movilidad</p>
 
         <h2 class="hero-headline">
           ALPH<span>₂</span>A
         </h2>
 
         <p class="hero-sub">
-          Una iniciativa de la Universidad del Valle de Guatemala para desarrollar
-          un Urban Concept propulsado por hidrógeno como plataforma de investigación,
-          formación y movilidad sostenible para Latinoamérica.
+          Plataforma universitaria dedicada a explorar la aplicación del hidrógeno
+          en movilidad eficiente, celdas de combustible, seguridad energética y
+          formación de talento técnico para Guatemala y Latinoamérica.
         </p>
+
+        <div class="hero-actions hero-actions--intro">
+          <button class="btn btn-primary" type="button" onclick="document.getElementById('proyecto')?.scrollIntoView({ behavior: 'smooth' })">
+            Conoce el proyecto
+          </button>
+          <button class="btn btn-secondary" type="button" onclick="document.getElementById('tecnologia')?.scrollIntoView({ behavior: 'smooth' })">
+            Ver aplicación
+          </button>
+        </div>
       </div>
 
-      <div class="hero-logo-wrap reveal reveal-delay-1">
+      <div class="hero-media reveal reveal-delay-1">
         <div class="hero-particles" aria-hidden="true"></div>
-        <img src="Logo.png" alt="Logo Alph₂a" class="hero-logo" />
+        <div class="chem-visual chem-visual--hero" aria-label="Logo Alph₂a">
+          <img src="Logo.png" alt="Logo Alph₂a" class="chem-visual__logo" />
+        </div>
       </div>
-    </div>
-
-    <div class="hero-actions hero-actions--intro">
-      <button class="btn-primary" type="button" onclick="document.getElementById('proyecto')?.scrollIntoView({ behavior: 'smooth' })">Conoce el proyecto</button>
-      <button class="btn-outline" type="button" onclick="document.getElementById('tecnologia')?.scrollIntoView({ behavior: 'smooth' })">Ver enfoque</button>
     </div>
   </header>
 
-  <div class="stats-bar reveal" role="region" aria-label="Estadísticas del proyecto">
+  <div class="stats-bar reveal" role="region" aria-label="Datos del proyecto">
     <div class="stat-item">
       <span class="stat-num">2025</span>
       <span class="stat-label">Nacimiento del equipo</span>
     </div>
 
     <div class="stat-item">
-      <span class="stat-num">2027</span>
-      <span class="stat-label">Meta de competencia</span>
+      <span class="stat-num">H₂</span>
+      <span class="stat-label">Vector energético</span>
     </div>
 
     <div class="stat-item">
@@ -113,115 +89,143 @@
     </div>
 
     <div class="stat-item">
-      <span class="stat-num">LatAm</span>
-      <span class="stat-label">Proyección regional</span>
+      <span class="stat-num">2027</span>
+      <span class="stat-label">Meta internacional</span>
     </div>
   </div>
 
   <section class="section reveal" id="proyecto" aria-labelledby="about-title">
-    <h2 class="section-title" id="about-title">El Proyecto</h2>
-    <div class="section-accent"></div>
+    <div class="section-heading">
+      <p class="section-kicker">Proyecto</p>
+      <h2 class="section-title" id="about-title">Aplicación del hidrógeno en movilidad</h2>
+    </div>
 
-    <div class="two-col">
-      <p class="body-text">
-        AlpHa es una iniciativa de la Universidad del Valle de Guatemala orientada al
-        diseño, construcción y validación de un vehículo de alta eficiencia energética
-        para competir en Shell Eco-Marathon Americas 2027. Más que un prototipo, el
-        proyecto funciona como una plataforma de investigación aplicada donde convergen
-        ingeniería, sostenibilidad y formación de talento especializado.
-      </p>
-      <p class="body-text">
-        Su propósito es abrir camino en Guatemala y en la región hacia nuevas capacidades
-        en movilidad limpia, generando experiencia real en desarrollo de vehículos,
-        trabajo interdisciplinario y resolución de desafíos de energía del mundo real.
-        Cada etapa del proyecto busca dejar resultados medibles, documentados y replicables.
-      </p>
+    <div class="two-col two-col--balanced">
+      <div class="text-stack">
+        <p class="body-text">
+          Alph₂a es una iniciativa de la Universidad del Valle de Guatemala orientada
+          al diseño, construcción y validación de un vehículo de alta eficiencia
+          energética. El proyecto funciona como una plataforma de investigación
+          aplicada donde convergen ingeniería, sostenibilidad, química y formación
+          de talento especializado.
+        </p>
+        <p class="body-text">
+          El enfoque central es estudiar cómo el hidrógeno puede integrarse en sistemas
+          reales de movilidad: desde almacenamiento y conversión electroquímica hasta
+          seguridad operativa, instrumentación, pruebas y comunicación científica.
+        </p>
+      </div>
+
+      <article class="chem-panel" aria-label="Principios del enfoque químico">
+        <div class="chem-panel__formula">2H₂ + O₂ → 2H₂O</div>
+        <p class="chem-panel__title">Energía limpia desde la reacción</p>
+        <p class="chem-panel__body">
+          En una celda de combustible, el hidrógeno se combina con oxígeno para
+          producir electricidad, calor y agua. Ese principio guía la propuesta técnica
+          del equipo.
+        </p>
+      </article>
     </div>
   </section>
 
   <section class="section section-light reveal" aria-labelledby="features-title">
-    <h2 class="section-title" id="features-title">¿Por qué Alph₂a?</h2>
-    <div class="section-accent section-accent--green"></div>
+    <div class="section-heading">
+      <p class="section-kicker">Valor</p>
+      <h2 class="section-title" id="features-title">¿Por qué Alph₂a?</h2>
+    </div>
 
     <div class="features-grid">
-      <div class="feature-card reveal reveal-delay-1">
+      <article class="feature-card reveal reveal-delay-1">
         <div class="feature-icon">
-          <i class="ti ti-leaf" aria-hidden="true"></i>
+          <i class="ti ti-atom" aria-hidden="true"></i>
         </div>
-        <p class="feature-title">Movilidad con impacto real</p>
-        <p class="feature-body">Responde al reto de transformar el transporte con soluciones más limpias, eficientes y relevantes para el futuro de la región.</p>
-      </div>
+        <p class="feature-title">Química aplicada</p>
+        <p class="feature-body">Convierte conceptos de electroquímica e hidrógeno en pruebas, datos y decisiones de diseño para un prototipo funcional.</p>
+      </article>
 
-      <div class="feature-card reveal reveal-delay-2">
+      <article class="feature-card reveal reveal-delay-2">
         <div class="feature-icon">
           <i class="ti ti-bolt" aria-hidden="true"></i>
         </div>
-        <p class="feature-title">Investigación aplicada</p>
-        <p class="feature-body">Convierte el aprendizaje en resultados concretos mediante diseño, manufactura, pruebas y validación en un escenario internacional exigente.</p>
-      </div>
+        <p class="feature-title">Movilidad eficiente</p>
+        <p class="feature-body">Busca demostrar soluciones de transporte con menor impacto ambiental y alto aprovechamiento energético.</p>
+      </article>
 
-      <div class="feature-card reveal reveal-delay-3">
+      <article class="feature-card reveal reveal-delay-3">
         <div class="feature-icon">
-          <i class="ti ti-tool" aria-hidden="true"></i>
+          <i class="ti ti-microscope" aria-hidden="true"></i>
         </div>
-        <p class="feature-title">Talento pionero</p>
-        <p class="feature-body">Busca formar a una nueva generación de ingenieros con experiencia práctica en energía, movilidad y desarrollo tecnológico de alto nivel.</p>
-      </div>
+        <p class="feature-title">Investigación real</p>
+        <p class="feature-body">Integra diseño, manufactura, instrumentación, seguridad y validación en un contexto académico con proyección internacional.</p>
+      </article>
     </div>
   </section>
 
   <section class="section section-dark reveal" id="tecnologia" aria-labelledby="tech-title">
-    <h2 class="section-title section-title--light" id="tech-title">Nuestro enfoque</h2>
-    <div class="section-accent"></div>
+    <div class="section-heading">
+      <p class="section-kicker section-kicker--light">Tecnología</p>
+      <h2 class="section-title section-title--light" id="tech-title">Nuestro enfoque</h2>
+    </div>
 
-    <div class="two-col">
-      <div class="content-placeholder content-placeholder--dark" aria-hidden="true">
-        Tecnología específica próximamente
+    <div class="two-col two-col--media">
+      <div class="image-card image-card--chemical reveal reveal-delay-1" aria-label="Visual de celda de combustible de hidrógeno">
+        <div class="fuel-cell-visual">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="image-card__formula">Ánodo · Membrana · Cátodo</p>
       </div>
 
-      <div>
-        
-
-        <div class="tech-row">
-          <div class="tech-item">
-            <div class="tech-dot" aria-hidden="true"></div>
-            <div>
-              <p class="tech-text-title">Visión</p>
-              <p class="tech-text-body">Ser el equipo referente de Latinoamérica en movilidad de hidrógeno llevando el primer
-vehículo urbano propulsado por celda de combustible de hidrógeno a competir
-internacionalmente, y sentando las bases tecnológicas, científicas y de infraestructura para
-que el hidrógeno verde se consolide como vector energético real en la región, inspirados en
-el modelo de Japón</p>
-            </div>
+      <div class="tech-row">
+        <article class="tech-item">
+          <div class="tech-dot" aria-hidden="true"></div>
+          <div>
+            <p class="tech-text-title">Visión</p>
+            <p class="tech-text-body">
+              Ser un equipo referente en Latinoamérica en movilidad con hidrógeno,
+              llevando un vehículo urbano de alta eficiencia a competencia internacional
+              y fortaleciendo capacidades técnicas para la región.
+            </p>
           </div>
+        </article>
 
-          <div class="tech-item">
-            <div class="tech-dot" aria-hidden="true"></div>
-            <div>
-              <p class="tech-text-title">Misión</p>
-              <p class="tech-text-body">Somos un equipo de la Universidad del Valle de Guatemala de ingeniería, nacido en 2025,
-                dedicado al desarrollo de vehículos de alta eficiencia energética como plataforma de
-                investigación aplicada. A través de la competencia internacional Shell Eco-Marathon,
-                construimos conocimiento técnico real en tecnología de celdas de combustible e hidrógeno,
-                formando a la próxima generación de ingenieros que liderarán la transición energética de
-                Latinoamérica.
-                </p>
-            </div>
+        <article class="tech-item">
+          <div class="tech-dot" aria-hidden="true"></div>
+          <div>
+            <p class="tech-text-title">Misión</p>
+            <p class="tech-text-body">
+              Desarrollar conocimiento práctico en celdas de combustible, integración
+              eléctrica, diseño mecánico, seguridad e instrumentación para formar a la
+              próxima generación de ingenieros.
+            </p>
           </div>
+        </article>
 
-        </div>
+        <article class="tech-item">
+          <div class="tech-dot" aria-hidden="true"></div>
+          <div>
+            <p class="tech-text-title">Aplicación</p>
+            <p class="tech-text-body">
+              Evaluar el uso del hidrógeno como portador energético en vehículos,
+              considerando eficiencia, almacenamiento, operación segura y desempeño.
+            </p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
   <section class="section reveal" id="equipo" aria-labelledby="areas-title">
-    <h2 class="section-title" id="areas-title">Áreas de trabajo</h2>
-    <div class="section-accent"></div>
+    <div class="section-heading">
+      <p class="section-kicker">Equipo</p>
+      <h2 class="section-title" id="areas-title">Áreas de trabajo</h2>
+    </div>
 
     <p class="body-text areas-intro reveal reveal-delay-1">
-      AlpHa se construye desde el trabajo interdisciplinario. Estas son las áreas
-      generales que hacen posible convertir una propuesta ambiciosa en un proyecto
-      ejecutable, medible y sostenible en el tiempo.
+      Alph₂a se construye desde el trabajo interdisciplinario. Cada área aporta una
+      pieza del sistema: reacción, energía, estructura, control, comunicación y gestión.
     </p>
 
     <div class="areas-grid">
@@ -229,36 +233,37 @@ el modelo de Japón</p>
         <div class="area-card__icon"><i class="ti ti-flask" aria-hidden="true"></i></div>
         <p class="area-card__name">Hidrógeno</p>
         <p class="area-card__count">Línea estratégica</p>
-        <p class="area-card__body">Investigación aplicada, seguridad operativa y construcción de conocimiento en torno a energías limpias y movilidad del futuro.</p>
+        <p class="area-card__body">Investigación aplicada, seguridad operativa y conocimiento alrededor de celdas de combustible y movilidad limpia.</p>
       </article>
 
       <article class="area-card reveal reveal-delay-2">
         <div class="area-card__icon"><i class="ti ti-building-bank" aria-hidden="true"></i></div>
-        <p class="area-card__name"> Administración </p>
+        <p class="area-card__name">Administración</p>
         <p class="area-card__count">Soporte institucional</p>
-        <p class="area-card__body">Coordinación, financiamiento, documentación, comunicación y vinculación con aliados que fortalecen el alcance del proyecto.</p>
+        <p class="area-card__body">Coordinación, financiamiento, documentación, comunicación y relación con aliados estratégicos.</p>
       </article>
 
       <article class="area-card reveal reveal-delay-3">
         <div class="area-card__icon"><i class="ti ti-settings" aria-hidden="true"></i></div>
         <p class="area-card__name">Mecánica</p>
         <p class="area-card__count">Desarrollo estructural</p>
-        <p class="area-card__body">Diseño, manufactura, integración y validación del vehículo como plataforma funcional para la competencia y la investigación.</p>
+        <p class="area-card__body">Diseño, manufactura, integración y validación del vehículo como plataforma funcional de investigación.</p>
       </article>
 
       <article class="area-card reveal reveal-delay-4">
-        <div class="area-card__icon"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+        <div class="area-card__icon"><i class="ti ti-circuit-resistor" aria-hidden="true"></i></div>
         <p class="area-card__name">Eléctrica</p>
         <p class="area-card__count">Control y monitoreo</p>
-        <p class="area-card__body">Integración de sistemas, adquisición de datos, pruebas y seguimiento del desempeño para respaldar decisiones técnicas con evidencia.</p>
+        <p class="area-card__body">Integración de sistemas, adquisición de datos, pruebas y seguimiento del desempeño energético.</p>
       </article>
     </div>
   </section>
 
   <section class="cta-section reveal" id="contacto" aria-labelledby="cta-title">
-    <h2 class="cta-title" id="cta-title">Construyendo el siguiente paso</h2>
-    <p class="cta-sub">La landing presentará la visión general del proyecto, mientras que contacto, equipo específico y tecnología detallada se desarrollarán en páginas separadas.</p>
-    <button class="btn-primary" type="button" style="margin-top: 6px;">Próximamente</button>
+    <p class="section-kicker section-kicker--light">Siguiente paso</p>
+    <h2 class="cta-title" id="cta-title">Construyendo movilidad desde la química</h2>
+    <p class="cta-sub">El proyecto conecta ciencia, ingeniería y sostenibilidad para convertir el hidrógeno en aprendizaje aplicado.</p>
+    <button class="btn btn-primary" type="button" onclick="window.location.href='educacion.html'">Explorar educación</button>
   </section>
 
   <footer class="footer reveal">

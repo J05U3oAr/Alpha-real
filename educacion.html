@@ -13,43 +13,58 @@
 </head>
 <body>
 
-<h1 class="sr-only">Alph₂a — Centro educativo sobre hidrógeno y funcionamiento del proyecto</h1>
+<h1 class="sr-only">Alph₂a — Centro educativo sobre hidrógeno aplicado a movilidad sostenible</h1>
 
 <div class="boceto-root">
   <header class="hero page-hero reveal is-visible">
     <nav class="nav-bar" aria-label="Navegación principal">
-      <div class="nav-logo" aria-label="Logo Alph₂a">
-        <a href="index.html" aria-label="Volver al inicio">
-          <img src="Logo.png" alt="Logo Alph₂a" class="nav-logo__image" />
-        </a>
-      </div>
+      <a class="nav-logo" href="index.html" aria-label="Volver al inicio">
+        <img src="Logo.png" alt="Logo Alph₂a" class="nav-logo__image" />
+      </a>
 
       <ul class="nav-links" role="list">
         <li><a href="index.html#proyecto">Proyecto</a></li>
-        <li><a href="index.html#tecnologia">Tecnología</a></li>
+        <li><a href="index.html#tecnologia">Aplicación</a></li>
         <li><a href="educacion.html" aria-current="page">Educación</a></li>
         <li><a href="index.html#equipo">Equipo</a></li>
         <li><a href="index.html#contacto">Contacto</a></li>
       </ul>
 
-      <button class="nav-cta" type="button" onclick="window.location.href='index.html'">Volver al inicio</button>
+      <button class="btn btn-nav" type="button" onclick="window.location.href='index.html'">Volver al inicio</button>
     </nav>
 
-    <div class="hero-content">
+    <div class="molecule-field" aria-hidden="true">
+      <span class="molecule molecule--one"></span>
+      <span class="molecule molecule--two"></span>
+    </div>
+
+    <div class="hero-content page-hero__content">
       <div class="hero-copy">
-        <p class="hero-eyebrow">Aprendizaje · Hidrógeno · Movilidad</p>
+        <p class="hero-eyebrow">Aprendizaje · Hidrógeno · Energía</p>
         <h2 class="hero-headline">Centro Educativo</h2>
         <p class="hero-sub">
-          Un espacio dedicado a explicar el uso del hidrógeno en vehículos y el
-          funcionamiento del proyecto Alph₂a, manteniendo el orden de contenido que definiste.
+          Un espacio para comprender cómo se aplica el hidrógeno en movilidad,
+          qué ocurre dentro de una celda de combustible y cómo Alph₂a convierte
+          esa ciencia en un proyecto de ingeniería.
         </p>
+      </div>
+      <div class="page-hero__image image-card--chemical" aria-label="Visual educativo de hidrógeno aplicado">
+        <div class="fuel-cell-visual">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="image-card__formula">H₂ → electricidad + H₂O</p>
       </div>
     </div>
   </header>
 
   <section class="section reveal" aria-labelledby="educacion-title">
-    <h2 class="section-title" id="educacion-title">Educación</h2>
-    <div class="section-accent"></div>
+    <div class="section-heading">
+      <p class="section-kicker">Educación</p>
+      <h2 class="section-title" id="educacion-title">Hidrógeno aplicado</h2>
+    </div>
 
     <div class="edu-tabs" role="tablist" aria-label="Secciones educativas">
       <button class="edu-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-h2" id="tab-h2" data-tab-target="panel-h2">
@@ -64,113 +79,111 @@
 
     <div class="edu-panel active reveal reveal-delay-1 is-visible" id="panel-h2" role="tabpanel" aria-labelledby="tab-h2">
       <div class="h2-highlight">
-        El hidrógeno (H₂) es el elemento más abundante del universo. Cuando se utiliza como combustible en vehículos, solo emite vapor de agua, con potencial de reducir drásticamente las emisiones asociadas al transporte. La tecnología HHO permite incorporarlo en motores convencionales sin necesidad de reemplazar el vehículo completo.
+        El hidrógeno (H₂) puede actuar como portador de energía. En un vehículo con
+        celda de combustible, se transforma en electricidad para alimentar el sistema
+        de propulsión, emitiendo principalmente vapor de agua durante la operación.
       </div>
 
       <div class="h2-grid">
         <article class="h2-card">
-          <div class="h2-card__icon"><i class="ti ti-droplet" aria-hidden="true"></i></div>
-          <p class="h2-card__title">¿Qué es el HHO?</p>
-          <p class="h2-card__body">El gas HHO, también llamado gas de Brown, es una mezcla de hidrógeno y oxígeno obtenida mediante electrólisis del agua. Al inyectarse en el motor, mejora la combustión del combustible convencional y puede ayudar a reducir consumo y emisiones.</p>
+          <div class="h2-card__icon"><i class="ti ti-battery-automotive" aria-hidden="true"></i></div>
+          <p class="h2-card__title">Celda de combustible</p>
+          <p class="h2-card__body">Convierte energía química en electricidad mediante una reacción electroquímica controlada entre hidrógeno y oxígeno.</p>
         </article>
 
         <article class="h2-card">
-          <div class="h2-card__icon"><i class="ti ti-engine" aria-hidden="true"></i></div>
-          <p class="h2-card__title">Compatibilidad vehicular</p>
-          <p class="h2-card__body">El sistema está pensado para motores de gasolina y diésel existentes. No reemplaza el combustible base, sino que lo potencia, por eso se presenta como un potenciador. La instalación puede plantearse de forma no invasiva y reversible.</p>
+          <div class="h2-card__icon"><i class="ti ti-car" aria-hidden="true"></i></div>
+          <p class="h2-card__title">Movilidad limpia</p>
+          <p class="h2-card__body">Permite estudiar vehículos eficientes con autonomía, tiempos de abastecimiento y operación distintos a los sistemas eléctricos convencionales.</p>
         </article>
 
         <article class="h2-card">
-          <div class="h2-card__icon"><i class="ti ti-leaf" aria-hidden="true"></i></div>
-          <p class="h2-card__title">Beneficios ambientales</p>
-          <p class="h2-card__body">Al mejorar la eficiencia de combustión, se busca reducir gases contaminantes como CO, HC y NOx. Esto lo vuelve una alternativa de transición hacia la movilidad sostenible, aplicable sin esperar infraestructura completa de hidrógeno puro.</p>
+          <div class="h2-card__icon"><i class="ti ti-shield-check" aria-hidden="true"></i></div>
+          <p class="h2-card__title">Seguridad operativa</p>
+          <p class="h2-card__body">El diseño debe considerar ventilación, sensores, presión, aislamiento eléctrico, protocolos de prueba y manejo responsable del gas.</p>
         </article>
 
         <article class="h2-card">
-          <div class="h2-card__icon"><i class="ti ti-bulb" aria-hidden="true"></i></div>
-          <p class="h2-card__title">Mitos vs realidades</p>
-          <p class="h2-card__body">El hidrógeno puede manejarse de forma segura con diseño y operación adecuados. En sistemas HHO, el gas se genera bajo demanda y no se almacena en grandes cantidades, lo que ayuda a minimizar riesgos operativos.</p>
+          <div class="h2-card__icon"><i class="ti ti-chart-dots" aria-hidden="true"></i></div>
+          <p class="h2-card__title">Datos y validación</p>
+          <p class="h2-card__body">La eficiencia se evalúa con mediciones de consumo, potencia, temperatura, voltaje, flujo, peso y desempeño en ruta.</p>
         </article>
       </div>
 
-      <p class="h2-process-label">¿Cómo funciona? — Proceso simplificado</p>
-      <div class="h2-process" aria-label="Proceso simplificado del uso de HHO">
+      <p class="h2-process-label">Proceso simplificado</p>
+      <div class="h2-process" aria-label="Proceso simplificado de una aplicación de hidrógeno">
         <div class="h2-step">
           <div class="h2-step__num">1</div>
-          <p class="h2-step__label">Agua destilada en celda</p>
+          <p class="h2-step__label">Hidrógeno almacenado</p>
         </div>
         <div class="h2-step">
           <div class="h2-step__num">2</div>
-          <p class="h2-step__label">Electrólisis genera HHO</p>
+          <p class="h2-step__label">Ingreso a la celda</p>
         </div>
         <div class="h2-step">
           <div class="h2-step__num">3</div>
-          <p class="h2-step__label">Gas inyectado al motor</p>
+          <p class="h2-step__label">Reacción electroquímica</p>
         </div>
         <div class="h2-step">
           <div class="h2-step__num">4</div>
-          <p class="h2-step__label">Mejor combustión</p>
+          <p class="h2-step__label">Electricidad para el motor</p>
         </div>
         <div class="h2-step">
           <div class="h2-step__num">5</div>
-          <p class="h2-step__label">Menos emisiones</p>
+          <p class="h2-step__label">Agua como subproducto</p>
         </div>
       </div>
     </div>
 
     <div class="edu-panel" id="panel-func" role="tabpanel" aria-labelledby="tab-func">
-      <p class="boceto-note">
-        <i class="ti ti-pencil" aria-hidden="true" style="color: var(--teal); margin-right: 6px;"></i>
-        Boceto estructural — el contenido se agregará próximamente.
-      </p>
-
       <div class="boceto-grid">
         <article class="boceto-card">
           <div class="boceto-card__header">
             <div class="boceto-card__num">1</div>
-            <p class="boceto-card__title">Origen del proyecto</p>
+            <p class="boceto-card__title">Investigación</p>
           </div>
-          <p class="boceto-card__body">[ Texto pendiente — historia, motivación y contexto del proyecto Alph₂a ]</p>
+          <p class="boceto-card__body">Se estudian requerimientos de energía, seguridad, materiales, masa, integración eléctrica y operación del sistema.</p>
         </article>
 
         <article class="boceto-card">
           <div class="boceto-card__header">
             <div class="boceto-card__num">2</div>
-            <p class="boceto-card__title">Modelo de negocio</p>
+            <p class="boceto-card__title">Diseño</p>
           </div>
-          <p class="boceto-card__body">[ Texto pendiente — cómo funciona el modelo, instalación, distribución, etc. ]</p>
+          <p class="boceto-card__body">El equipo transforma los resultados en arquitectura del vehículo, selección de componentes y criterios de manufactura.</p>
         </article>
 
         <article class="boceto-card">
           <div class="boceto-card__header">
             <div class="boceto-card__num">3</div>
-            <p class="boceto-card__title">Fases del proyecto</p>
+            <p class="boceto-card__title">Prototipado</p>
           </div>
-          <p class="boceto-card__body">[ Texto pendiente — etapas: investigación, prototipo, piloto, escalamiento ]</p>
+          <p class="boceto-card__body">Se integran sistemas mecánicos, eléctricos y de control para validar el comportamiento del prototipo en etapas.</p>
         </article>
 
         <article class="boceto-card">
           <div class="boceto-card__header">
             <div class="boceto-card__num">4</div>
-            <p class="boceto-card__title">Impacto esperado</p>
+            <p class="boceto-card__title">Pruebas</p>
           </div>
-          <p class="boceto-card__body">[ Texto pendiente — métricas de impacto ambiental, económico y social ]</p>
+          <p class="boceto-card__body">Los datos de laboratorio y pista ayudan a ajustar eficiencia, confiabilidad, seguridad y desempeño antes de competir.</p>
         </article>
       </div>
 
-      <div class="boceto-full">
-        <p class="boceto-full__label">
-          <i class="ti ti-photo" aria-hidden="true" style="margin-right: 6px;"></i>
-          Diagrama / infografía del proyecto — pendiente
-        </p>
+      <div class="project-map image-card--chemical" aria-label="Visual de integración del proyecto">
+        <div class="chem-visual chem-visual--compact">
+          <img src="Logo.png" alt="Logo Alph₂a" class="chem-visual__logo" />
+          <span class="chem-visual__formula">H₂</span>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="cta-section reveal" aria-labelledby="cta-title">
+    <p class="section-kicker section-kicker--light">Continuar</p>
     <h2 class="cta-title" id="cta-title">Explora más del proyecto</h2>
-    <p class="cta-sub">Regresa a la página principal para continuar con la visión general de Alph₂a.</p>
-    <button class="btn-primary" type="button" onclick="window.location.href='index.html'">Ir al inicio</button>
+    <p class="cta-sub">Regresa a la página principal para ver la visión general de Alph₂a.</p>
+    <button class="btn btn-primary" type="button" onclick="window.location.href='index.html'">Ir al inicio</button>
   </section>
 
   <footer class="footer reveal">
