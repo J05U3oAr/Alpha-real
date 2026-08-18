@@ -6,6 +6,13 @@ const hero = document.querySelector('.hero');
 const heroParticles = document.querySelector('.hero-particles');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const heroIntroDelay = 1650;
+const initialHashTarget = window.location.hash
+  ? document.querySelector(window.location.hash)
+  : null;
+
+if (initialHashTarget?.classList.contains('reveal')) {
+  initialHashTarget.classList.add('is-visible');
+}
 
 if (hero) {
   if (prefersReducedMotion.matches) {

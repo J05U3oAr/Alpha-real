@@ -1,3 +1,7 @@
 _proposal_extract.txt
 
-assets/
+assets/*
+!assets/
+!assets/equipo-alpha-uvg.png
+!assets/chasis-cad-alpha.png
+!assets/panel-logo-patrocinio.png
